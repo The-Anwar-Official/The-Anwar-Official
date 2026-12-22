@@ -1,38 +1,21 @@
-# Hi, I'm Anwar Ali 👋
+<div align="center">
 
-**MCA Student | Java, Python & Agentic AI Developer**
-Building AI agents, games, automation and useful web experiences.
+<img src="assets/header.svg" width="100%" alt="ANWAR ALI"/>
+<img src="assets/about.svg" width="100%" alt="About"/>
+<img src="assets/stack.svg" width="100%" alt="Stack"/>
+<img src="assets/projects.svg" width="100%" alt="Featured projects"/>
 
-I turn ideas into working products — from AI-powered career tools and scam-safety platforms to HTML5 games and interactive websites.
-
-## What I work with
-
-- **Languages:** Java, Python, C, C++, JavaScript, HTML, CSS
-- **Web:** Bootstrap, Tailwind CSS, WordPress, responsive UI, interactive animations
-- **AI & Automation:** AI agents, agentic AI, MCP, n8n
-- **Interests:** Cyber security, game development, product building
+</div>
 
 ## Featured projects
-
-- **[Smart Career Assistant](https://github.com/The-Anwar-Official/smart-career-assistant)** — AI-powered Android app for resume building, mock interviews, placement preparation and career guidance, built with Java, Firebase and Gemini AI.
-- **[TRACER — Scam Safety Web](https://github.com/The-Anwar-Official/TRACER-Scam-Safety-Web)** — Interactive scam-awareness and message-analysis platform that helps users spot warning signs and make safer digital decisions.
-- **[Personal Portfolio](https://github.com/The-Anwar-Official/Personal-Portfolio-112)** — Dark-themed portfolio built with Next.js, Tailwind CSS and Framer Motion.
-- **[Pottery & Crockery by Ali](https://github.com/The-Anwar-Official/POTTERY-CROCKERY-BY-ALI)** — E-commerce experience with interactive 3D visuals, built with React, Vite, Three.js and GSAP.
-- **[NEXUS Gaming](https://github.com/The-Anwar-Official/NEXUS-Gaming)** — Modern gaming and esports website.
-
-## Currently building
-
-- **ZORUSH** — casual HTML5 arcade game with an Aura Shift mechanic, submitted to CrazyGames and playable on [itch.io](https://learnerofworld.itch.io/zorush).
-- **TwistWala** — daily YouTube Shorts channel built around original visual-twist stories.
-- Experiments with **AI agents, MCP and automation**.
-
-## Certifications
-
-12 certificates including HackerRank Java & Python, Infosys Artificial Intelligence, Anthropic Claude Code & AI Fluency, and Scaler agentic AI / MCP masterclasses. Full list on LinkedIn.
+- **[Smart Career Assistant](https://github.com/The-Anwar-Official/smart-career-assistant)** — AI Android app (Java, Firebase, Gemini AI)
+- **[TRACER — Scam Safety Web](https://github.com/The-Anwar-Official/TRACER-Scam-Safety-Web)** — scam-awareness platform
+- **[ZORUSH](https://learnerofworld.itch.io/zorush)** — HTML5 arcade game, submitted to CrazyGames
+- **[Personal Portfolio](https://github.com/The-Anwar-Official/Personal-Portfolio-112)** — Next.js, Tailwind, Framer Motion
 
 ## Let's connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-anwar--ali--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anwar-ali-dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00BCD4?style=for-the-badge)](https://personal-portfolio-112.vercel.app)
+[![YouTube](https://img.shields.io/badge/YouTube-TwistWalaDaily-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@TwistWalaDaily)
 
-- LinkedIn: [anwar-ali-dev](https://www.linkedin.com/in/anwar-ali-dev/)
-- Portfolio: [personal-portfolio-112.vercel.app](https://personal-portfolio-112.vercel.app)
-- YouTube: [@TwistWalaDaily](https://youtube.com/@TwistWalaDaily)
-- Location: Jaipur, Rajasthan, India
+Jaipur, Rajasthan, India
