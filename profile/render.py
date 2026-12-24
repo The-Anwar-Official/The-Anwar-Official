@@ -156,6 +156,54 @@ def face_paths():
 FACE,FSIZE=face_paths()
 print("face lines",len(FACE),FSIZE)
 
+# Hand-drawn neon portrait (from the white-background photo) — clean lines,
+# correct nose/glasses/moustache placement. Coordinates in header-card space.
+FACE_ART=[
+ # hair outer silhouette (wavy top, sides down to ears)
+ ("M118,196 C96,150 104,92 140,58 Q170,26 214,20 Q258,14 296,38 Q338,66 342,126 C343,154 338,178 330,198",2.6),
+ # hair inner waves
+ ("M138,96 C160,62 200,44 238,48 C206,58 178,76 162,104",1.7),
+ ("M196,40 C232,34 272,48 296,76 C266,58 232,52 204,58",1.7),
+ ("M126,150 C132,112 154,84 184,68 C160,92 146,120 142,152",1.7),
+ ("M322,150 C314,112 294,86 268,70 C292,94 304,122 306,154",1.7),
+ ("M170,52 C196,36 234,32 264,42",1.7),
+ # hairline / forehead
+ ("M140,150 C160,118 196,104 228,106 C262,104 296,120 314,150 C296,128 264,118 228,119 C194,118 162,128 140,150",2.0),
+ # ears
+ ("M120,198 C106,196 100,214 108,232 C114,246 126,250 132,242",2.0),
+ ("M330,198 C344,196 350,214 342,232 C336,246 324,250 318,242",2.0),
+ # face outline / jaw
+ ("M132,168 C126,232 138,298 172,340 C196,368 214,376 228,376 C242,376 262,368 286,340 C318,298 330,232 322,168",2.4),
+ # brows (thick, straightish)
+ ("M150,188 Q184,176 216,186",3.6),
+ ("M240,186 Q274,174 306,188",3.6),
+ # glasses frames (rectangular, rounded corners) + bridge + temples
+ ("M146,196 Q146,190 154,190 L210,190 Q220,190 220,200 L218,228 Q217,242 202,243 L166,243 Q150,242 148,228 Z",2.4),
+ ("M238,200 Q238,190 248,190 L302,190 Q310,190 310,196 L308,228 Q306,242 290,243 L256,243 Q241,242 240,228 Z",2.4),
+ ("M220,202 Q229,196 238,202",2.4),
+ ("M146,200 L128,194",2.0),
+ ("M310,200 L326,194",2.0),
+ # eyes + irises
+ ("M162,216 Q183,205 204,216 Q183,225 162,216",1.9),
+ ("M254,216 Q275,205 296,216 Q275,225 254,216",1.9),
+ ("M183,215 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0",1.9),
+ ("M275,215 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0",1.9),
+ # nose: straight bridge down one side, nostril base curve
+ ("M232,208 C230,232 226,252 218,266 Q217,274 226,276 L240,276 Q248,274 246,266",2.2),
+ ("M214,272 Q222,280 232,279 Q243,280 250,272",1.8),
+ # moustache (two wings from centre)
+ ("M168,304 Q198,288 228,297 Q258,288 288,304",4.6),
+ # lips
+ ("M204,320 Q228,328 252,320 M214,330 Q228,336 242,330",2.0),
+ # chin tuft + light beard jaw line
+ ("M218,336 Q228,342 238,336",1.8),
+ ("M162,292 C172,338 198,362 228,363 C258,362 284,338 294,292",1.6),
+ # neck + mandarin collar + shoulders
+ ("M196,368 L196,398 M260,368 L260,398",2.0),
+ ("M178,392 Q228,414 278,392 L286,424 M170,424 L178,392",2.2),
+ ("M120,424 C140,404 158,396 178,392 M336,424 C316,404 298,396 278,392",2.0),
+]
+
 # seven-segment-ish tube digits / letters as simple stroke font
 FONT={
 'A':[(0,1,0.5,0),(0.5,0,1,1),(0.22,0.62,0.78,0.62)],'N':[(0,1,0,0),(0,0,1,1),(1,1,1,0)],
@@ -193,10 +241,8 @@ for theme in ("dark","light"):
     # HEADER
     c=Card(1280,440,theme,7.2,91.7)
     # face scaled into left 430x400
-    sx=400/FSIZE[0]; sy=400/FSIZE[1]; s=min(sx,sy); ox=30; oy=20
-    for i,ln in enumerate(FACE):
-        d="M"+" L".join(f"{ox+p[0]*s:.1f},{oy+p[1]*s:.1f}" for p in ln)
-        c.tube(d,0.15+i*0.1,0.8,1.7)
+    for i,(d,w) in enumerate(FACE_ART):
+        c.tube(d,0.15+i*0.09,0.8,w)
     tube_word(c,"ANWAR",500,95,120,delay=1.2,step=0.35,width=9)
     c.fade_text(500,275,"MCA Student | Java, Python & Agentic AI Developer",3.2,size=26,weight=700)
     c.fade_text(505,325,"Jaipur, India  ·  @The-Anwar-Official",3.8,size=24,fill=c.p["sub"],mono=True)
