@@ -131,14 +131,25 @@ def face_paths():
     # white-background photo: tight head crop so face features read clearly
     im=im.crop((int(W*0.27),int(H*0.015),int(W*0.74),int(H*0.60)))
     im=im.resize((340,int(340*im.size[1]/im.size[0])))
-    gray=im.convert("L").filter(ImageFilter.GaussianBlur(1.4))
+    # light trace: fewer levels + stronger blur so beard/moustache stay light
+    gray=im.convert("L").filter(ImageFilter.GaussianBlur(2.2))
     lines=[]
-    for level in (55,85,115,145,175,205):
+    for level in (65,110,160):
         for ln in contours(gray,level):
-            ln=rdp(ln,2.0)
+            ln=rdp(ln,3.0)
             length=sum(math.hypot(ln[i+1][0]-ln[i][0],ln[i+1][1]-ln[i][1]) for i in range(len(ln)-1))
-            if length>18 and len(ln)>=3: lines.append((length,ln))
-    lines.sort(key=lambda t:-t[0]); lines=[l for _,l in lines[:60]]
+            if length>24 and len(ln)>=3: lines.append((length,ln))
+    lines.sort(key=lambda t:-t[0])
+    # keep only the longest few lines in the moustache/beard zone (lower face)
+    kept=[]; lower=0
+    for length,ln in lines:
+        cy=sum(p[1] for p in ln)/len(ln)/im.size[1]
+        if cy>0.62:
+            if lower>=7: continue
+            lower+=1
+        kept.append(ln)
+        if len(kept)>=30: break
+    lines=kept
     lines.sort(key=lambda l:min(p[1] for p in l))
     return lines, im.size
 
@@ -185,7 +196,7 @@ for theme in ("dark","light"):
     sx=400/FSIZE[0]; sy=400/FSIZE[1]; s=min(sx,sy); ox=30; oy=20
     for i,ln in enumerate(FACE):
         d="M"+" L".join(f"{ox+p[0]*s:.1f},{oy+p[1]*s:.1f}" for p in ln)
-        c.tube(d,0.15+i*0.07,0.8,2.4)
+        c.tube(d,0.15+i*0.1,0.8,1.7)
     tube_word(c,"ANWAR",500,95,120,delay=1.2,step=0.35,width=9)
     c.fade_text(500,275,"MCA Student | Java, Python & Agentic AI Developer",3.2,size=26,weight=700)
     c.fade_text(505,325,"Jaipur, India  ·  @The-Anwar-Official",3.8,size=24,fill=c.p["sub"],mono=True)
