@@ -110,6 +110,10 @@ def contours(img, level):
 
 def rdp(pts,eps):
     if len(pts)<3: return pts
+    if math.hypot(pts[0][0]-pts[-1][0],pts[0][1]-pts[-1][1])<2 and len(pts)>8:
+        # closed loop: split at farthest point so simplification works
+        far=max(range(len(pts)),key=lambda i:math.hypot(pts[i][0]-pts[0][0],pts[i][1]-pts[0][1]))
+        return rdp(pts[:far+1],eps)[:-1]+rdp(pts[far:],eps)
     a,b=pts[0],pts[-1]; dmax=0; idx=0
     for i in range(1,len(pts)-1):
         # distance
@@ -124,17 +128,17 @@ def face_paths():
     if not os.path.exists(path):
         import base64; open(path,"wb").write(base64.b64decode(open(path+".b64").read()))
     im=Image.open(path).convert("RGB"); W,H=im.size
-    # centre head/shoulders crop (dark background photo)
-    im=im.crop((int(W*0.325),int(H*0.06),int(W*0.71),int(H*0.68)))
-    im=im.resize((300,int(300*im.size[1]/im.size[0])))
-    gray=im.convert("L").filter(ImageFilter.GaussianBlur(2))
+    # white-background photo: tight head crop so face features read clearly
+    im=im.crop((int(W*0.27),int(H*0.015),int(W*0.74),int(H*0.60)))
+    im=im.resize((340,int(340*im.size[1]/im.size[0])))
+    gray=im.convert("L").filter(ImageFilter.GaussianBlur(1.4))
     lines=[]
-    for level in (40,70,100,130,160,190):
+    for level in (55,85,115,145,175,205):
         for ln in contours(gray,level):
-            ln=rdp(ln,2.2)
+            ln=rdp(ln,2.0)
             length=sum(math.hypot(ln[i+1][0]-ln[i][0],ln[i+1][1]-ln[i][1]) for i in range(len(ln)-1))
-            if length>28 and len(ln)>=3: lines.append((length,ln))
-    lines.sort(key=lambda t:-t[0]); lines=[l for _,l in lines[:34]]
+            if length>18 and len(ln)>=3: lines.append((length,ln))
+    lines.sort(key=lambda t:-t[0]); lines=[l for _,l in lines[:60]]
     lines.sort(key=lambda l:min(p[1] for p in l))
     return lines, im.size
 
@@ -181,7 +185,7 @@ for theme in ("dark","light"):
     sx=400/FSIZE[0]; sy=400/FSIZE[1]; s=min(sx,sy); ox=30; oy=20
     for i,ln in enumerate(FACE):
         d="M"+" L".join(f"{ox+p[0]*s:.1f},{oy+p[1]*s:.1f}" for p in ln)
-        c.tube(d,0.15+i*0.14,0.8,2.6)
+        c.tube(d,0.15+i*0.07,0.8,2.4)
     tube_word(c,"ANWAR",500,95,120,delay=1.2,step=0.35,width=9)
     c.fade_text(500,275,"MCA Student | Java, Python & Agentic AI Developer",3.2,size=26,weight=700)
     c.fade_text(505,325,"Jaipur, India  ·  @The-Anwar-Official",3.8,size=24,fill=c.p["sub"],mono=True)
