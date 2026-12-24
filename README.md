@@ -1,21 +1,23 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="ANWAR — MCA Student, Java Python and Agentic AI Developer, Jaipur India" src="profile/cards/header-dark.svg" width="100%"></picture>
 
-<img src="assets/header.svg" width="100%" alt="ANWAR ALI"/>
-<img src="assets/about.svg" width="100%" alt="About"/>
-<img src="assets/stack.svg" width="100%" alt="Stack"/>
-<img src="assets/projects.svg" width="100%" alt="Featured projects"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="About Anwar" src="profile/cards/about-dark.svg" width="100%"></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Tech stack" src="profile/cards/stack-dark.svg" width="100%"></picture>
 
-## Featured projects
-- **[Smart Career Assistant](https://github.com/The-Anwar-Official/smart-career-assistant)** — AI Android app (Java, Firebase, Gemini AI)
-- **[TRACER — Scam Safety Web](https://github.com/The-Anwar-Official/TRACER-Scam-Safety-Web)** — scam-awareness platform
-- **[ZORUSH](https://learnerofworld.itch.io/zorush)** — HTML5 arcade game, submitted to CrazyGames
-- **[Personal Portfolio](https://github.com/The-Anwar-Official/Personal-Portfolio-112)** — Next.js, Tailwind, Framer Motion
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats" src="profile/cards/stats-dark.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Languages" src="profile/cards/languages-dark.svg" width="49%"></picture>
 
-## Let's connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-anwar--ali--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anwar-ali-dev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00BCD4?style=for-the-badge)](https://personal-portfolio-112.vercel.app)
-[![YouTube](https://img.shields.io/badge/YouTube-TwistWalaDaily-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@TwistWalaDaily)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.svg"><img alt="Contributions" src="profile/cards/contributions-dark.svg" width="100%"></picture>
 
-Jaipur, Rajasthan, India
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-head-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-head-light.svg"><img alt="Projects" src="profile/cards/projects-head-dark.svg" width="100%"></picture>
+
+<a href="https://github.com/The-Anwar-Official/stocksaathi"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="StockSaathi" src="profile/cards/project-1-dark.svg" width="49%"></picture></a>
+
+<a href="https://github.com/The-Anwar-Official/ordersaathi"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="OrderSaathi" src="profile/cards/project-2-dark.svg" width="49%"></picture></a>
+
+<a href="https://github.com/The-Anwar-Official/growth-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img alt="Growth Desk" src="profile/cards/project-3-dark.svg" width="49%"></picture></a>
+
+<a href="https://github.com/The-Anwar-Official/creator-growth-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img alt="Creator Growth Tracker" src="profile/cards/project-4-dark.svg" width="49%"></picture></a>
+
+<a href="https://github.com/The-Anwar-Official"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img alt="GitHub" src="profile/cards/link-1-dark.svg" width="23%"></picture></a> <a href="https://www.linkedin.com/in/anwar-ali-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img alt="LinkedIn" src="profile/cards/link-2-dark.svg" width="23%"></picture></a> <a href="https://www.youtube.com/@TwistWalaDaily"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img alt="YouTube" src="profile/cards/link-3-dark.svg" width="23%"></picture></a> <a href="https://personal-portfolio-112.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img alt="Portfolio" src="profile/cards/link-4-dark.svg" width="23%"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="Thanks for stopping by" src="profile/cards/footer-dark.svg" width="100%"></picture>
