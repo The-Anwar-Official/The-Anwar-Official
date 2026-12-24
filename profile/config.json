@@ -1,0 +1,8 @@
+{"username":"The-Anwar-Official","name":"ANWAR","role":"MCA Student | Java, Python & Agentic AI Developer","location":"Jaipur, India","portrait":"portrait.jpg",
+"stack":["Java","Python","JavaScript","C","C++","HTML","CSS","Bootstrap","n8n","AI Agents","MCP","Cyber Security","FastAPI","Git","GitHub","Vercel"],
+"projects":[
+{"name":"StockSaathi","url":"https://github.com/The-Anwar-Official/stocksaathi","desc":"Inventory, batch expiry alerts, buyers and payment reminders for FMCG distributors","lang":"Python · FastAPI"},
+{"name":"OrderSaathi","url":"https://github.com/The-Anwar-Official/ordersaathi","desc":"Order management for Indian small shops — customers, payments, WhatsApp sharing","lang":"Python · FastAPI"},
+{"name":"Growth Desk","url":"https://github.com/The-Anwar-Official/growth-desk","desc":"Knowledge-led lead workspace, scoring, drafts and content planner for IT consulting","lang":"Python · FastAPI"},
+{"name":"Creator Growth Tracker","url":"https://github.com/The-Anwar-Official/creator-growth-tracker","desc":"Java + Python dashboard for YouTube, LinkedIn and GitHub growth with streaks","lang":"Java · Python"}],
+"links":[["GitHub","https://github.com/The-Anwar-Official"],["LinkedIn","https://www.linkedin.com/in/anwar-ali-dev"],["YouTube","https://www.youtube.com/@TwistWalaDaily"],["Portfolio","https://personal-portfolio-112.vercel.app"]]}
